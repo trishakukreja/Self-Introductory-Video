@@ -1,6 +1,6 @@
 # Self-Introductory-Video
 
-Hi, I’m a third-year Computer Science student specializing in Artificial Intelligence and Machine Learning. I’m passionate about building intelligent systems and using data to solve real-world problems.
+Hi, I’m a final-year Computer Science student specializing in Artificial Intelligence and Machine Learning. I’m passionate about building intelligent systems and using data to solve real-world problems.
 
 I have hands-on experience with Python and libraries like NumPy and Pandas for data manipulation, Scikit-learn for building and training machine learning models, and Matplotlib for data visualization and creating insightful graphs.
 
